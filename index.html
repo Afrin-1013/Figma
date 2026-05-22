@@ -1,0 +1,63 @@
+<!DOCTYPE html><html>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Coworking Landing Page</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#faf7f2;color:#222}
+nav{display:flex;justify-content:space-between;padding:25px 8%}
+.logo{font-weight:700}
+nav ul{display:flex;gap:25px;list-style:none}
+.hero,.section{padding:70px 8%;display:flex;align-items:center;justify-content:space-between;gap:50px}
+.hero-text,.text{flex:1}
+h1{font-size:52px;margin-bottom:20px}
+p{color:#666;line-height:1.7}
+.btn{background:#ff6b3d;color:white;border:none;padding:12px 22px;border-radius:6px;margin-top:20px}
+.hero-img,.imgbox{flex:1;height:400px;background:#ddd;border-radius:150px 150px 0 0;display:flex;align-items:center;justify-content:center}
+.features{padding:70px 8%;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:30px}
+.card{padding:20px;background:white;border-radius:10px}
+.footer{padding:40px 8%;background:#fff0ea}
+@media(max-width:768px){.hero,.section{flex-direction:column} .grid{grid-template-columns:1fr 1fr} h1{font-size:36px} nav ul{display:none}}
+</style>
+</head>
+<body>
+<nav>
+<div class='logo'>1Space</div>
+<ul><li>Home</li><li>About</li><li>Spaces</li><li>Contact</li></ul>
+</nav>
+<section class='hero'>
+<div class='hero-text'>
+<small>WORKSPACE</small>
+<h1>A new way to revolutionise your workspace to yourself</h1>
+<p>Beautiful coworking spaces designed for comfort and productivity.</p>
+<button class='btn'>Get Started</button>
+</div>
+<div class='hero-img'>Image Here</div>
+</section>
+<section class='section'>
+<div class='imgbox'>Gallery</div>
+<div class='text'>
+<small>SERVICES</small>
+<h2>Solutions designed for all your needs</h2>
+<p>Flexible office spaces with premium facilities.</p>
+<button class='btn'>Learn More</button>
+</div>
+</section>
+<section class='features'>
+<h2>The benefits that will make you comfort</h2>
+<div class='grid'>
+<div class='card'>Community Events</div>
+<div class='card'>Exercise Facilities</div>
+<div class='card'>High Speed Wifi</div>
+<div class='card'>Global Access</div>
+<div class='card'>Comfort Lounge</div>
+</div>
+</section>
+<div class='footer'>
+<h2>Ready to try different work environment now?</h2>
+<button class='btn'>Get Started</button>
+</div>
+</body>
+</html>
